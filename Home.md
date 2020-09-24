@@ -1,0 +1,1 @@
+Dokumentation für die EGW Webseite, welche für anderen auch interesant sein kann.
