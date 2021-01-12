@@ -7,4 +7,4 @@ Seite bearbeiten/erstellen auf der das Formular platziert wird
 - Absatz "Formular" hinzufügen
 - Titel des erstellten Formular wählen
 - Seite speichern
-![](gitbu.com/test)
+![](github.com/test)
