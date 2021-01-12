@@ -1,11 +1,11 @@
-Menu: Struktur -> Blocklayout -> Bibliothek benutzerdefinierter Blöcke ()
+Menu: Struktur -> Blöcke
 - Benutzerdefinierten Block hinzufügen
 - Slider auswählen
 - Name des Sliders in Blockbeschreibung
 - Seitenabschnitt hinzufügen
 - Speichern
 
-Dann Menu: Struktur -> Blocklayout
+Dann Blocklayout
 - Bei der Region "Slider - Node (Fields)" -> Block platzieren
 - Slider suchen und platzieren
 - Häckchen bei Titel anzeigen entfernen
