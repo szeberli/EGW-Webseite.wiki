@@ -1,0 +1,3 @@
+- Oben in Menu auf eigenen Nutzernamen klicken -> Profil bearbeiten
+- Informationen bearbeiten (aktuelles Passwort ist erforderlich)
+- Speichern
