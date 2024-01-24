@@ -1,1 +1,2 @@
-Hier gibt es ein aktualisiertes Manual zur Bedienung der Agenda: [Anleitung_Kalender_EGW2.0_1.5.pdf](https://github.com/szeberli/EGW-Webseite/blob/master/Anleitung_Kalender_EGW2.0_1.5.pdf)
+Hier gibt es ein aktualisiertes Manual zur Bedienung der Agenda: [Anleitung_Kalender_EGW2.0_1.5.pdf](https://github.com/szeberli/EGW-Webseite/blob/master/Anleitung_Kalender_EGW2.0_1.5.pdf).
+Das entsprechende [.docx](https://github.com/szeberli/EGW-Webseite/blob/master/Anleitung_Kalender_EGW2.0_1.5.docx) könnt ihr an euer Bedürfnisse und Regelungen anpassen.
